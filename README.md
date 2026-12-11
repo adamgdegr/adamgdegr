@@ -11,8 +11,13 @@ Howdy, I'm **Adam Garza. 👋** I'm a software developer with a strong passion f
 
 <!-- ## Projects 🏗️
 
-Being a software developer usually means I also build projects as a means to build up my contributions on GitHub. So here's some featured projects
-I spent time building and maintaining.-->
+Being a software developer usually means I also build projects as a means to build up my contributions on GitHub. So here's some featured projects I spent time building and maintaining.-->
+
+### Other Repositories 📦
+
+In my opinion, these are not really considered full-scale projects, but they might be interesting for those who are curious enough to take a look.
+
+- [adamgdegr/dotfiles](https://github.com/adamgdegr/dotfiles) [Scripts, (dot) file configuration(s), and more personal configuration for my current setup.]
 
 ## Certifications 🎓
 
@@ -27,4 +32,3 @@ These certifications are what I am currently working on to complete and add to m
 
 - CompTIA Network+ Certification
 - CompTIA Security+ Certification
-- Cisco CCNA 1, CCNA 2, and CCNA3
