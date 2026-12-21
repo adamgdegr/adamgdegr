@@ -9,9 +9,11 @@
 
 Howdy, I'm **Adam Garza. 👋** I'm a software developer with a strong passion for cybersecurity, currently spending my time building side projects and picking up new technical skills.
 
-<!-- ## Projects 🏗️
+## Projects 🏗️
 
-Being a software developer usually means I also build projects as a means to build up my contributions on GitHub. So here's some featured projects I spent time building and maintaining.-->
+Being a software developer usually means I also build projects as a means to build up my contributions on GitHub. So here's some featured projects I spent time building and maintaining.
+
+- [adamgdegr/Happy](https://github.com/adamgdegr/Happy) [Open-source Discord bot to connect Roblox roleplay communities.]
 
 ### Other Repositories 📦
 
